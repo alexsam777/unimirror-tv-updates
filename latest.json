@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 5,
-  "versionName": "1.0.0-alpha.5",
-  "size": 2062038,
-  "sha256": "b92e0ac4a6c79e474afed7044772d6e53a259ca912582f72a1d412d3c5000c6f",
-  "notesRu": "• Независимый порт AirPlay с резервным выбором при конфликте.\n• Экспериментальная диагностика Android/Xiaomi: Wi-Fi Direct и поиск устройств.\n• Miracast-зеркалирование пока не реализовано.",
-  "notesEn": "• Independent AirPlay control port with conflict fallback.\n• Experimental Android/Xiaomi Wi-Fi Direct capability and peer discovery screen.\n• Miracast mirroring is not implemented yet."
+  "versionCode": 6,
+  "versionName": "1.0.0-alpha.6",
+  "size": 2066134,
+  "sha256": "a741d58074a21b2a5820d354fb8d1e7589dae8b1e26f94ca7a9c2d8ed91d57ad",
+  "notesRu": "• Независимый лёгкий модуль Miracast: RTSP M1/M2 и разбор RTP/MPEG-TS.\n• Диагностика системных возможностей WFD и локальный тест движка.\n• Без отдельного приложения на телефоне. Реальное зеркалирование пока не реализовано.",
+  "notesEn": "• Standalone lightweight Miracast module: RTSP M1/M2 and RTP/MPEG-TS parsing.\n• WFD permission diagnostics and local engine test.\n• No companion app. Live mirroring is not implemented yet."
 }
