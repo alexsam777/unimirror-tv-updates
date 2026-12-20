@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 4,
-  "versionName": "1.0.0-alpha.4",
-  "size": 2053846,
-  "sha256": "1e720eeb85dbda3f13da7b326036a544454a786ff5b61a24aabf5d60a9d03905",
-  "notesRu": "• Новая иконка, баннер Android TV и логотип UniMirror TV.\n• На главном экране отображается реальная установленная версия.\n• Выбранное качество и фокус пульта имеют разные цвета.\n• При проверке и загрузке обновления кнопка сохраняет фокус.",
-  "notesEn": "• New UniMirror TV icon, Android TV banner and in-app logo.\n• Home screen shows the actual installed version.\n• Selected quality and D-pad focus have distinct colors.\n• Update button keeps its focus during checking and downloading."
+  "versionCode": 5,
+  "versionName": "1.0.0-alpha.5",
+  "size": 2062038,
+  "sha256": "b92e0ac4a6c79e474afed7044772d6e53a259ca912582f72a1d412d3c5000c6f",
+  "notesRu": "• Независимый порт AirPlay с резервным выбором при конфликте.\n• Экспериментальная диагностика Android/Xiaomi: Wi-Fi Direct и поиск устройств.\n• Miracast-зеркалирование пока не реализовано.",
+  "notesEn": "• Independent AirPlay control port with conflict fallback.\n• Experimental Android/Xiaomi Wi-Fi Direct capability and peer discovery screen.\n• Miracast mirroring is not implemented yet."
 }
