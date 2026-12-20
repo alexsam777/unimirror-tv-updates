@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 3,
-  "versionName": "1.0.0-alpha.3",
-  "size": 1959246,
-  "sha256": "d3c4c57a68a66989b708675537717a59ee22f0de6259af292fbf52ed42d8d46e",
-  "notesRu": "• Экспериментальное управление: формат команды AirPlay Event без CSeq.\n• При отсутствии ответа не закрывается сокет аудиосессии; повтор команды исключён.\n• Диагностика этапа сбоя и блокировка неответившего канала до переподключения.",
-  "notesEn": "• Experimental media remote: AirPlay Event request without CSeq.\n• Keep accepted event socket open on command failure; never retry.\n• Phase-specific diagnostics and disable failed controls until reconnect."
+  "versionCode": 4,
+  "versionName": "1.0.0-alpha.4",
+  "size": 2053846,
+  "sha256": "1e720eeb85dbda3f13da7b326036a544454a786ff5b61a24aabf5d60a9d03905",
+  "notesRu": "• Новая иконка, баннер Android TV и логотип UniMirror TV.\n• На главном экране отображается реальная установленная версия.\n• Выбранное качество и фокус пульта имеют разные цвета.\n• При проверке и загрузке обновления кнопка сохраняет фокус.",
+  "notesEn": "• New UniMirror TV icon, Android TV banner and in-app logo.\n• Home screen shows the actual installed version.\n• Selected quality and D-pad focus have distinct colors.\n• Update button keeps its focus during checking and downloading."
 }
