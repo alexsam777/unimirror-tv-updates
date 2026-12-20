@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packageName": "com.unimirror.tv",
+  "versionCode": 3,
+  "versionName": "1.0.0-alpha.3",
+  "size": 1959246,
+  "sha256": "d3c4c57a68a66989b708675537717a59ee22f0de6259af292fbf52ed42d8d46e",
+  "notesRu": "• Экспериментальное управление: формат команды AirPlay Event без CSeq.\n• При отсутствии ответа не закрывается сокет аудиосессии; повтор команды исключён.\n• Диагностика этапа сбоя и блокировка неответившего канала до переподключения.",
+  "notesEn": "• Experimental media remote: AirPlay Event request without CSeq.\n• Keep accepted event socket open on command failure; never retry.\n• Phase-specific diagnostics and disable failed controls until reconnect."
+}
