@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 8,
-  "versionName": "1.0.0-alpha.8",
-  "size": 2070230,
-  "sha256": "e79ee2ca73a73d2cdbc4031467424ee29ebe375a5652335cd507310b6c0d8483",
-  "notesRu": "• P2P: ожидание стабильного состояния и до двух повторов в пределах 30 секунд.\n• Компактная диагностика с журналом событий.\n• Единый подписанный выпуск через GitHub Actions.\n• Miracast-зеркалирование ещё не реализовано.",
-  "notesEn": "• P2P: wait for stability and up to two retries within 30 seconds.\n• Compact diagnostics with event log.\n• Unified signed GitHub Actions release.\n• Miracast mirroring is not implemented yet."
+  "versionCode": 9,
+  "versionName": "1.0.0-alpha.9",
+  "size": 2078422,
+  "sha256": "e35ea01e4c9bc4a231f65064511e8bdcc55065ed4e27058ccfb2639567c2e135",
+  "notesRu": "• Новый ручной тест группы P2P до 30 с с одной попыткой восстановления. Возможен краткий перерыв Wi-Fi.\n• Проверка известных системных пакетов Google Cast и WFD.\n• Локальный тест RTSP M1–M7. Зеркалирование с телефона пока недоступно.",
+  "notesEn": "• Manual P2P group trial up to 30 s with one recovery attempt. Wi-Fi can briefly disconnect.\n• Known Google Cast and WFD system package checks.\n• Local RTSP M1–M7 test. Phone mirroring is not yet available."
 }
