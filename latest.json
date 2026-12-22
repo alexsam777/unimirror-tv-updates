@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 9,
-  "versionName": "1.0.0-alpha.9",
-  "size": 2078422,
-  "sha256": "e35ea01e4c9bc4a231f65064511e8bdcc55065ed4e27058ccfb2639567c2e135",
-  "notesRu": "• Новый ручной тест группы P2P до 30 с с одной попыткой восстановления. Возможен краткий перерыв Wi-Fi.\n• Проверка известных системных пакетов Google Cast и WFD.\n• Локальный тест RTSP M1–M7. Зеркалирование с телефона пока недоступно.",
-  "notesEn": "• Manual P2P group trial up to 30 s with one recovery attempt. Wi-Fi can briefly disconnect.\n• Known Google Cast and WFD system package checks.\n• Local RTSP M1–M7 test. Phone mirroring is not yet available."
+  "versionCode": 10,
+  "versionName": "1.0.0-alpha.10",
+  "size": 2082518,
+  "sha256": "92675d185b8b61699c434de7cb75f3fcee10b87f0e45dcc4c6fe357580376cf2",
+  "notesRu": "• После обновления при первом открытии появляется окно «Что нового».\n• На главном экране появилась «История изменений» со всеми версиями с alpha.1. Она доступна без интернета.",
+  "notesEn": "• The first launch after an update shows what’s new.\n• Open Version history on the home screen to read all changes since alpha.1, even offline."
 }
