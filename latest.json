@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 11,
-  "versionName": "1.0.0-alpha.11",
+  "versionCode": 12,
+  "versionName": "1.0.0-alpha.12",
   "size": 2082518,
-  "sha256": "af2db4bc1a5873261cd50b690ec0395ee0520fa9eeb0273b39bc1f4a314dfa59",
-  "notesRu": "• На экране музыки AirPlay временно скрыты кнопки управления и их служебный статус. Фокус пульта сразу на кнопке «Назад».\n• С главного экрана временно убран переключатель «Экспериментальное управление».\n• Перед загрузкой новой версии можно прочитать список изменений и выбрать «Обновить» или «Отмена».",
-  "notesEn": "• AirPlay music playback controls and their status are temporarily hidden. The Back button gets initial focus.\n• The experimental remote switch is temporarily hidden on the home screen.\n• Review release notes and choose Update or Cancel before downloading a new version."
+  "sha256": "7336dce97267478d9635c73dc04ba7bf0d0507bb835759f3a6a7a5b4f6023315",
+  "notesRu": "• Изменён запуск системного установщика для следующих обновлений.\n• В конце истории изменений появилась локальная диагностика первых двух открытий приложения.",
+  "notesEn": "• Changed how the system installer opens for future updates.\n• Version history now includes local diagnostics for the first two app launches."
 }
