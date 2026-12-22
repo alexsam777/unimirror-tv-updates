@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 6,
-  "versionName": "1.0.0-alpha.6",
-  "size": 2066134,
-  "sha256": "a741d58074a21b2a5820d354fb8d1e7589dae8b1e26f94ca7a9c2d8ed91d57ad",
-  "notesRu": "• Независимый лёгкий модуль Miracast: RTSP M1/M2 и разбор RTP/MPEG-TS.\n• Диагностика системных возможностей WFD и локальный тест движка.\n• Без отдельного приложения на телефоне. Реальное зеркалирование пока не реализовано.",
-  "notesEn": "• Standalone lightweight Miracast module: RTSP M1/M2 and RTP/MPEG-TS parsing.\n• WFD permission diagnostics and local engine test.\n• No companion app. Live mirroring is not implemented yet."
+  "versionCode": 7,
+  "versionName": "1.0.0-alpha.7",
+  "size": 2070230,
+  "sha256": "10877b6316bcb830ba6d886277c4f453794434ae1270e0961edb667586546e5b",
+  "notesRu": "• Пассивная диагностика Wi-Fi без запуска P2P при открытии экрана.\n• Подробные состояния Wi-Fi и журнал переходов.\n• Поиск только вручную, остановка при нестабильности сети.\n• Зеркалирование Miracast ещё не реализовано.",
+  "notesEn": "• Passive Wi-Fi diagnostics without P2P initialization on screen opening.\n• Detailed Wi-Fi states and transition log.\n• Manual discovery only; stops on network instability.\n• Miracast mirroring is not implemented yet."
 }
