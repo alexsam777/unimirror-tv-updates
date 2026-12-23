@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 12,
-  "versionName": "1.0.0-alpha.12",
-  "size": 2082518,
-  "sha256": "7336dce97267478d9635c73dc04ba7bf0d0507bb835759f3a6a7a5b4f6023315",
-  "notesRu": "• Изменён запуск системного установщика для следующих обновлений.\n• В конце истории изменений появилась локальная диагностика первых двух открытий приложения.",
-  "notesEn": "• Changed how the system installer opens for future updates.\n• Version history now includes local diagnostics for the first two app launches."
+  "versionCode": 13,
+  "versionName": "1.0.0-alpha.13",
+  "size": 2086614,
+  "sha256": "c30a73466442cc4ed99ff859cc4370a9e7253599fad563570a5807caf6c348f0",
+  "notesRu": "• Тест группы ждёт стабильного P2P и повторяет запрос до трёх раз, если служба занята.\n• Добавлены счётчик переключений P2P за 10 секунд и инструкция для проверки Google Cast.\n• Приём экрана Miracast пока недоступен.",
+  "notesEn": "• The group test waits for stable P2P and retries up to three times when busy.\n• Added a 10-second P2P change counter and Google Cast test instructions.\n• Miracast screen reception is not yet available."
 }
