@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 13,
-  "versionName": "1.0.0-alpha.13",
-  "size": 2086614,
-  "sha256": "c30a73466442cc4ed99ff859cc4370a9e7253599fad563570a5807caf6c348f0",
-  "notesRu": "• Тест группы ждёт стабильного P2P и повторяет запрос до трёх раз, если служба занята.\n• Добавлены счётчик переключений P2P за 10 секунд и инструкция для проверки Google Cast.\n• Приём экрана Miracast пока недоступен.",
-  "notesEn": "• The group test waits for stable P2P and retries up to three times when busy.\n• Added a 10-second P2P change counter and Google Cast test instructions.\n• Miracast screen reception is not yet available."
+  "versionCode": 14,
+  "versionName": "1.0.0-alpha.14",
+  "size": 2505547,
+  "sha256": "ff02797684a3c01cddf9bb966816ae5a9c63b6b5af25bde4cdff09d6ccab75e7",
+  "notesRu": "• Проверка Wi-Fi Direct разделена на пять этапов. Видны смены состояния P2P и роль приставки.\n• Добавлен буфер для опоздавших пакетов RTP.\n• Можно проверить декодирование тестового кадра H.264 720p без телефона. Повтор экрана Miracast пока недоступен.\n• Google Cast и Google Home. Проверка команд Cast V2 внутри UniMirror, поиск сервиса Cast этой приставки в сети и инструкция для повтора экрана через Google Home. Сам UniMirror экран по Cast пока не принимает.",
+  "notesEn": "• Five-step Wi-Fi Direct test with P2P change counts and TV group role.\n• Late RTP packets now have a bounded wait.\n• Test a local 720p H.264 frame without a phone. Miracast screen reception is not yet available.\n• Google Cast and Google Home. Local Cast V2 command test, network discovery of the TV box’s Cast service and Google Home mirroring guide. UniMirror does not receive Cast screen streams yet."
 }
