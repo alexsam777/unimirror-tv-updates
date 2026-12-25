@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 15,
-  "versionName": "1.0.0-alpha.15",
-  "size": 2517963,
-  "sha256": "f7e281e5d20f47a4cc6682e7e96f48e69bca5e6eb43d557502047a8dacdd857c",
-  "notesRu": "• На главном экране есть отдельные инструкции для Apple и Android.\n• В разделе Android показывается имя приставки, если Google Cast его передаёт, и QR-код для установки Google Home.\n• Проверки собраны в разделе «Диагностика». Тест группы останавливается при частых переключениях P2P.\n• Для повтора экрана Android используется встроенный Google Cast.",
-  "notesEn": "• Separate Apple and Android guides on the home screen.\n• See the TV box name when advertised by Google Cast and scan a Google Home QR code.\n• Technical tests are in Diagnostics. The group test stops on rapid P2P changes.\n• Android mirroring uses the built-in Google Cast service."
+  "versionCode": 16,
+  "versionName": "1.0.0-alpha.16",
+  "size": 2763969,
+  "sha256": "fc8fc68d7923fa0dc09c83e77d775941cef0d58330e3c1ece8a65e47fef46a7a",
+  "notesRu": "• Android → Прямой приём. Откройте QR-код на телефоне и выберите видео. Оставьте страницу открытой. Используйте доверенную Wi-Fi сеть.\n• Управляйте показом с телефона. Кнопка ОК на пульте ставит видео на паузу и продолжает показ.\n• Имя AirPlay можно изменить в разделе Apple. На главном экране появились значки и отдельные статусы AirPlay и Google Cast.\n• Локальная проверка Miracast теперь передаёт видео через UDP. Для повтора экрана Android по-прежнему нужен системный Google Cast.",
+  "notesEn": "• Android → Direct video. Scan the QR code on your phone and select a video. Keep the page open on a trusted Wi-Fi network.\n• Control playback from your phone or press OK on the remote to pause and resume.\n• Rename AirPlay under Apple. Separate AirPlay and Google Cast status indicators and icons.\n• Local Miracast test now uses UDP. Android screen mirroring still requires system Google Cast."
 }
