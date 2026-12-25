@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 18,
-  "versionName": "1.0.0-alpha.18",
-  "size": 4750686,
-  "sha256": "51a09736a9c5d325f74f905de4aa068128467dc00241e301accd71a76a864a14",
-  "notesRu": "• Новый плеер для прямого приёма видео с телефона. Для совместимых профилей Dolby Vision доступно воспроизведение базового слоя HEVC.\n• Вертикальные ролики сохраняют пропорции. На телефоне видны формат, разрешение, частота кадров и декодер при наличии данных.\n• Прямой приём ждёт первый кадр, даже если размер видео ещё неизвестен.\n• При ошибке запуска роликов до 256 МиБ доступна автоматическая повторная попытка из временной копии при наличии места.\n• Телефон показывает ход резервной загрузки и подробности ошибки плеера.",
-  "notesEn": "• Direct video uses Media3 and can play the HEVC base layer of compatible Dolby Vision profiles.\n• Portrait clips retain their aspect ratio. The phone shows format, resolution, frame rate and decoder when available.\n• Direct video waits for the first frame even if the video size is initially unknown.\n• If streaming fails to start, clips up to 256 MiB are retried from temporary storage when space permits.\n• The phone shows fallback transfer progress and player error details."
+  "versionCode": 19,
+  "versionName": "1.0.0-alpha.19",
+  "size": 4762974,
+  "sha256": "ac6c2edbeeaeb6f37159045ec24264b0bc2d932ea2645234b8490b0225d0883e",
+  "notesRu": "• Прямой приём поворачивает изображение по данным видео и сохраняет пропорции кадра.\n• Во время показа кнопки ← и → на пульте поворачивают изображение на 90°. Для следующего ролика ручной поворот сбрасывается.\n• При наличии места ролики до 32 МиБ полностью загружаются перед показом.\n• Для больших видео добавлены фоновая подгрузка и адаптивный запас 5–10 секунд перед стартом.\n• На телефоне видны скорость передачи, запас видео и число остановок на дозагрузку.",
+  "notesEn": "• Direct video applies the file rotation and preserves the frame aspect ratio.\n• Press Left or Right on the remote to rotate by 90° during playback. Each new clip starts with automatic rotation.\n• Clips up to 32 MiB preload fully when storage permits.\n• Larger videos use read-ahead and an adaptive 5–10 second startup target.\n• The phone shows transfer rate, buffered time and rebuffer count."
 }
