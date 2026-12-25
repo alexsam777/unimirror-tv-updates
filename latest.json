@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 23,
-  "versionName": "1.1",
+  "versionCode": 24,
+  "versionName": "1.1.1",
   "size": 4779358,
-  "sha256": "00d8e8652648f5d59c06ec425b635ad007386b16bc93a04343ea87806ec82574",
-  "notesRu": "• В меню Apple · AirPlay появилась «Синхронизация». Автоматический режим плавно компенсирует устойчивый дрейф в пределах 60 мс.\n• Для ручной настройки доступны значения от −300 до +300 мс. Если голос отстаёт, сдвиньте ползунок влево. Изменения действуют со следующего повтора экрана.\n• Обновлены сглаживание кадров и обработка очереди декодера. В истории видно направление дрейфа и число коррекций.",
-  "notesEn": "• Apple · AirPlay now includes Audio sync. Automatic mode gradually compensates sustained drift by up to 60 ms.\n• Manual offset ranges from −300 to +300 ms. Move left if speech lags. Changes apply to the next mirroring session.\n• Updated frame pacing and decoder queue handling. Session history shows drift direction and correction count."
+  "sha256": "a3d5a2ad4fcd5845e0c39f0f3c78c6b6a66ef2bcb2a9ea03340f7ac1da47f4aa",
+  "notesRu": "• В истории трансляций кнопки «Назад», «Экспорт», «Очистить» и «Диагностика» подсвечиваются при выборе пультом так же, как кнопки на главном экране.",
+  "notesEn": "• Back, Export, Clear and Diagnostics in Session history now use the same remote focus highlight as the home screen."
 }
