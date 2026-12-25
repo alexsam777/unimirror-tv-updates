@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 22,
-  "versionName": "1.0.0-alpha.22",
-  "size": 4775262,
-  "sha256": "a0fc9544154b480eac1250cd05a618281e48f2ed4364379d8a41a25738b306e7",
-  "notesRu": "• AirPlay. Ранние кадры могут выводиться чуть позже для более плавного движения. Дополнительный сдвиг ограничен 12 мс.\n• История трансляций. Добавлены FPS активного потока, отдельные счётчики пауз на входе и выходе, длительность дрейфа звука и видео и средний запас звука.\n• Экспорт HTML и JSON прямо на приставку. После сохранения виден путь к файлу. Системное окно выбора папки больше не требуется.",
-  "notesEn": "• AirPlay smooths early video frames with a scheduling adjustment of up to 12 ms.\n• History shows active stream FPS, separate input and output gaps, A/V drift duration and mean queued audio.\n• Save HTML and JSON reports directly on the TV. The saved path is shown even without a document picker."
+  "versionCode": 23,
+  "versionName": "1.1",
+  "size": 4779358,
+  "sha256": "00d8e8652648f5d59c06ec425b635ad007386b16bc93a04343ea87806ec82574",
+  "notesRu": "• В меню Apple · AirPlay появилась «Синхронизация». Автоматический режим плавно компенсирует устойчивый дрейф в пределах 60 мс.\n• Для ручной настройки доступны значения от −300 до +300 мс. Если голос отстаёт, сдвиньте ползунок влево. Изменения действуют со следующего повтора экрана.\n• Обновлены сглаживание кадров и обработка очереди декодера. В истории видно направление дрейфа и число коррекций.",
+  "notesEn": "• Apple · AirPlay now includes Audio sync. Automatic mode gradually compensates sustained drift by up to 60 ms.\n• Manual offset ranges from −300 to +300 ms. Move left if speech lags. Changes apply to the next mirroring session.\n• Updated frame pacing and decoder queue handling. Session history shows drift direction and correction count."
 }
