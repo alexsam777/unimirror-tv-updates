@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 17,
-  "versionName": "1.0.0-alpha.17",
-  "size": 2763969,
-  "sha256": "8a92b0e11ed26520cacd225f710abda1e631c755041f8b9c92acbad6330ad79d",
-  "notesRu": "• Прямой приём ищет адрес Wi-Fi или Ethernet, даже если Android не указал основную сеть.\n• При ошибке запуска видны этап сбоя и кнопка «Повторить».\n• Если QR-код не удалось создать, ссылку можно ввести в браузере телефона.",
-  "notesEn": "• Direct video checks Wi-Fi and Ethernet interfaces when Android omits default network details.\n• Startup errors identify the failed step and offer Retry.\n• If QR generation fails, enter the displayed link in your phone browser."
+  "versionCode": 18,
+  "versionName": "1.0.0-alpha.18",
+  "size": 4750686,
+  "sha256": "51a09736a9c5d325f74f905de4aa068128467dc00241e301accd71a76a864a14",
+  "notesRu": "• Новый плеер для прямого приёма видео с телефона. Для совместимых профилей Dolby Vision доступно воспроизведение базового слоя HEVC.\n• Вертикальные ролики сохраняют пропорции. На телефоне видны формат, разрешение, частота кадров и декодер при наличии данных.\n• Прямой приём ждёт первый кадр, даже если размер видео ещё неизвестен.\n• При ошибке запуска роликов до 256 МиБ доступна автоматическая повторная попытка из временной копии при наличии места.\n• Телефон показывает ход резервной загрузки и подробности ошибки плеера.",
+  "notesEn": "• Direct video uses Media3 and can play the HEVC base layer of compatible Dolby Vision profiles.\n• Portrait clips retain their aspect ratio. The phone shows format, resolution, frame rate and decoder when available.\n• Direct video waits for the first frame even if the video size is initially unknown.\n• If streaming fails to start, clips up to 256 MiB are retried from temporary storage when space permits.\n• The phone shows fallback transfer progress and player error details."
 }
