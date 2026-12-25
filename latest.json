@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 24,
-  "versionName": "1.1.1",
-  "size": 4779358,
-  "sha256": "a3d5a2ad4fcd5845e0c39f0f3c78c6b6a66ef2bcb2a9ea03340f7ac1da47f4aa",
-  "notesRu": "• В истории трансляций кнопки «Назад», «Экспорт», «Очистить» и «Диагностика» подсвечиваются при выборе пультом так же, как кнопки на главном экране.",
-  "notesEn": "• Back, Export, Clear and Diagnostics in Session history now use the same remote focus highlight as the home screen."
+  "versionCode": 25,
+  "versionName": "1.2",
+  "size": 4767070,
+  "sha256": "b06c2b467f2b984bd3c8e26fe1f15eefa360e90a1c7a2f03cbeae2c17a2f8312",
+  "notesRu": "• Для каждого нового подключения AirPlay введите в окне пароля на iPhone, iPad или Mac шестизначный код с телевизора. Код действует 60 секунд.\n• В окне обновления сразу выбрана кнопка «Обновить», после установки — «ОК».\n• Упростили диагностику. Добавили локальную проверку приёма видео Google Cast. Для повтора экрана Android используйте Google Home.",
+  "notesEn": "• For each new AirPlay connection, enter the six-digit TV code in the password prompt on your iPhone, iPad or Mac. The code is valid for 60 seconds.\n• Update is focused before installation and OK is focused after installation.\n• Simplified diagnostics and added a local Cast video reception test. Use Google Home to mirror your Android screen."
 }
