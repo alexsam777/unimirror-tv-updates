@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 19,
-  "versionName": "1.0.0-alpha.19",
-  "size": 4762974,
-  "sha256": "ac6c2edbeeaeb6f37159045ec24264b0bc2d932ea2645234b8490b0225d0883e",
-  "notesRu": "• Прямой приём поворачивает изображение по данным видео и сохраняет пропорции кадра.\n• Во время показа кнопки ← и → на пульте поворачивают изображение на 90°. Для следующего ролика ручной поворот сбрасывается.\n• При наличии места ролики до 32 МиБ полностью загружаются перед показом.\n• Для больших видео добавлены фоновая подгрузка и адаптивный запас 5–10 секунд перед стартом.\n• На телефоне видны скорость передачи, запас видео и число остановок на дозагрузку.",
-  "notesEn": "• Direct video applies the file rotation and preserves the frame aspect ratio.\n• Press Left or Right on the remote to rotate by 90° during playback. Each new clip starts with automatic rotation.\n• Clips up to 32 MiB preload fully when storage permits.\n• Larger videos use read-ahead and an adaptive 5–10 second startup target.\n• The phone shows transfer rate, buffered time and rebuffer count."
+  "versionCode": 20,
+  "versionName": "1.0.0-alpha.20",
+  "size": 4775262,
+  "sha256": "a19ac54abace1e656d6cadb91ed493ddb47d0bd83f1c3bd53b5175f3ea5daa43",
+  "notesRu": "• AirPlay пытается восстановить видео на следующем ключевом кадре при зависании декодера. Добавлены адаптивный запас звука и журнал восстановления.\n• Android → Miracast · ждать телефон. Приставка ждёт подключение к Wi-Fi Direct до двух минут. Подтвердите своё устройство пультом.\n• Добавлены согласование RTSP, приём RTP и показ H.264 720p30 со звуком AAC для совместимых источников без HDCP.\n• На экране видны этап подключения и счётчик пакетов. Если Redmi не видит приставку, используйте Google Home. Обнаружение Miracast зависит от прошивки.",
+  "notesEn": "• AirPlay attempts to recover stalled decoding at the next keyframe. Added adaptive audio buffering and recovery history.\n• Android → Miracast · wait for phone. The TV waits up to two minutes for a Wi-Fi Direct peer. Confirm your device with the remote.\n• Experimental RTSP, RTP and H.264 720p30 playback with AAC audio for compatible sources without HDCP.\n• Connection stages and packet count. Miracast discovery depends on the firmware. Use Google Home if your phone cannot find the TV."
 }
