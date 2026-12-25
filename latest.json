@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 21,
-  "versionName": "1.0.0-alpha.21",
-  "size": 4767070,
-  "sha256": "b1b69032416226a6390dde4360fd9b597959b1b6f2c548b7a514c86a2310873b",
-  "notesRu": "• Miracast (эксперимент). Повторные попытки при занятом Wi-Fi Direct и задержке подключения телефона. После потерь RTP запрашивается ключевой кадр. Добавлен режим 640×480 при 60 Гц для совместимых декодеров. Обнаружение зависит от прошивки.\n• AirPlay. В истории сеанса доступны оценки пауз звука и изменения синхронизации аудио и видео. Данные остаются на приставке.\n• При следующих обновлениях приложение предупредит о нехватке места и подскажет, что делать при ошибке загрузки.",
-  "notesEn": "• Experimental Miracast retries busy Wi-Fi Direct and delayed connections, requests a keyframe after RTP loss and offers 640×480 at 60 Hz on compatible decoders. Discovery depends on firmware.\n• AirPlay history estimates audio gaps and A/V drift locally.\n• Future updates warn about low storage and explain download errors."
+  "versionCode": 22,
+  "versionName": "1.0.0-alpha.22",
+  "size": 4775262,
+  "sha256": "a0fc9544154b480eac1250cd05a618281e48f2ed4364379d8a41a25738b306e7",
+  "notesRu": "• AirPlay. Ранние кадры могут выводиться чуть позже для более плавного движения. Дополнительный сдвиг ограничен 12 мс.\n• История трансляций. Добавлены FPS активного потока, отдельные счётчики пауз на входе и выходе, длительность дрейфа звука и видео и средний запас звука.\n• Экспорт HTML и JSON прямо на приставку. После сохранения виден путь к файлу. Системное окно выбора папки больше не требуется.",
+  "notesEn": "• AirPlay smooths early video frames with a scheduling adjustment of up to 12 ms.\n• History shows active stream FPS, separate input and output gaps, A/V drift duration and mean queued audio.\n• Save HTML and JSON reports directly on the TV. The saved path is shown even without a document picker."
 }
