@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 16,
-  "versionName": "1.0.0-alpha.16",
+  "versionCode": 17,
+  "versionName": "1.0.0-alpha.17",
   "size": 2763969,
-  "sha256": "fc8fc68d7923fa0dc09c83e77d775941cef0d58330e3c1ece8a65e47fef46a7a",
-  "notesRu": "• Android → Прямой приём. Откройте QR-код на телефоне и выберите видео. Оставьте страницу открытой. Используйте доверенную Wi-Fi сеть.\n• Управляйте показом с телефона. Кнопка ОК на пульте ставит видео на паузу и продолжает показ.\n• Имя AirPlay можно изменить в разделе Apple. На главном экране появились значки и отдельные статусы AirPlay и Google Cast.\n• Локальная проверка Miracast теперь передаёт видео через UDP. Для повтора экрана Android по-прежнему нужен системный Google Cast.",
-  "notesEn": "• Android → Direct video. Scan the QR code on your phone and select a video. Keep the page open on a trusted Wi-Fi network.\n• Control playback from your phone or press OK on the remote to pause and resume.\n• Rename AirPlay under Apple. Separate AirPlay and Google Cast status indicators and icons.\n• Local Miracast test now uses UDP. Android screen mirroring still requires system Google Cast."
+  "sha256": "8a92b0e11ed26520cacd225f710abda1e631c755041f8b9c92acbad6330ad79d",
+  "notesRu": "• Прямой приём ищет адрес Wi-Fi или Ethernet, даже если Android не указал основную сеть.\n• При ошибке запуска видны этап сбоя и кнопка «Повторить».\n• Если QR-код не удалось создать, ссылку можно ввести в браузере телефона.",
+  "notesEn": "• Direct video checks Wi-Fi and Ethernet interfaces when Android omits default network details.\n• Startup errors identify the failed step and offer Retry.\n• If QR generation fails, enter the displayed link in your phone browser."
 }
