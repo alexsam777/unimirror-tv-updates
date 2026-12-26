@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 27,
-  "versionName": "1.4",
-  "size": 4775262,
-  "sha256": "2f2f5c37d7636fda4220d8dc688aa547c49cee3e63d679e73e1f8edde0877ace",
-  "notesRu": "• При повторе экрана AirPlay кадры после коротких пауз выводятся равномернее. Приёмник подстраивает аудиобуфер и плавно корректирует устойчивое отставание звука.\n• В истории сеанса появились данные о паузах при выводе изображения на экран и размере дополнительного аудиобуфера.\n• У окна кода AirPlay теперь мягкий фиолетовый фон и светлые ячейки для цифр.",
-  "notesEn": "• AirPlay screen mirroring now spaces out frames after short pauses, adapts the audio buffer and adjusts sync when audio repeatedly falls behind.\n• Session history shows display timing gaps and extra audio buffer capacity.\n• The AirPlay code panel now has a muted violet background and light lavender digit tiles."
+  "versionCode": 28,
+  "versionName": "1.5",
+  "size": 4783454,
+  "sha256": "bd93cc9a827fcc5ef0b1210eb3729a6e1776ae71f30c3473c6a4727460fb3d6b",
+  "notesRu": "• В меню Apple · AirPlay → «Видео и звук» появились два режима. По умолчанию включено «Плавное видео» с буфером до 150 мс. «Стандартный» сохраняет низкую задержку.\n• В режиме «Плавное видео» приёмник согласует время показа кадров с частотой экрана и временными метками AirPlay.\n• В истории сеанса видны частота экрана, оценка FPS потока, опоздания кадров, паузы и данные синхронизации часов.",
+  "notesEn": "• Apple · AirPlay → Video & audio offers two modes. Smooth video is on by default with up to 150 ms of buffering. Standard keeps latency low.\n• Smooth video schedules frames using AirPlay timestamps and display refresh timing.\n• Session history shows display refresh rate, estimated stream FPS, late frames, gaps and clock sync diagnostics."
 }
