@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 26,
-  "versionName": "1.3",
+  "versionCode": 27,
+  "versionName": "1.4",
   "size": 4775262,
-  "sha256": "61e86d32c84a9499e27ac97278932ef5c01e7f7702c0adcc329c8d2615485117",
-  "notesRu": "• Код AirPlay теперь состоит из четырёх цифр и появляется на телевизоре в начале подключения. Введите все цифры в поле пароля на устройстве Apple.\n• Если телефон запросил пароль раньше, на телевизоре выберите Apple · AirPlay → «Показать PIN».\n• При следующих обновлениях достаточно один раз нажать «Обновить». В окне виден процент загрузки. После выдачи разрешения Android загрузка продолжится автоматически.",
-  "notesEn": "• The TV now displays a four-digit AirPlay code when pairing starts. Enter all four digits in the password field on your Apple device.\n• If the phone asks for a password first, choose Apple · AirPlay → Show PIN on the TV.\n• For future updates, press Update once to see download progress. The download continues automatically after you grant Android installation permission."
+  "sha256": "2f2f5c37d7636fda4220d8dc688aa547c49cee3e63d679e73e1f8edde0877ace",
+  "notesRu": "• При повторе экрана AirPlay кадры после коротких пауз выводятся равномернее. Приёмник подстраивает аудиобуфер и плавно корректирует устойчивое отставание звука.\n• В истории сеанса появились данные о паузах при выводе изображения на экран и размере дополнительного аудиобуфера.\n• У окна кода AirPlay теперь мягкий фиолетовый фон и светлые ячейки для цифр.",
+  "notesEn": "• AirPlay screen mirroring now spaces out frames after short pauses, adapts the audio buffer and adjusts sync when audio repeatedly falls behind.\n• Session history shows display timing gaps and extra audio buffer capacity.\n• The AirPlay code panel now has a muted violet background and light lavender digit tiles."
 }
