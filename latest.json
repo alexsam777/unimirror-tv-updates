@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 29,
-  "versionName": "1.6",
-  "size": 4783454,
-  "sha256": "6482e84ee15bf048024a409c3fcc55a9410dee43fadf053a9d0a8f405a31d4c3",
-  "notesRu": "• На главном экране остались два способа подключения — Apple · AirPlay и Android · Google Home.\n• В «Настройках» можно выбрать разрешение и автозапуск. В «Сервисе» доступны перезапуск, история, обновления, поддержка и сведения о версии.\n• В инструкции Google Home остались имя приставки, поиск и QR-код. Экспериментальные способы подключения скрыты.",
-  "notesEn": "• The home screen now offers Apple · AirPlay and Android · Google Home.\n• Settings contains resolution and auto-start. Tools contains restart, history, updates, support and version information.\n• The Google Home guide keeps device discovery, the receiver name and QR code. Experimental connection options are hidden."
+  "versionCode": 30,
+  "versionName": "1.7",
+  "size": 4787774,
+  "sha256": "16d945f7c18fe2d4988a3b174dd5de96e6bbfc9fe584b91daed05ebfc993988f",
+  "notesRu": "• «Проверить обновления» и «Поблагодарить автора» теперь на главном экране.\n• У AirPlay и Google Cast отдельные индикаторы. Зелёная галочка означает готовность, красный крестик — недоступность или ошибку проверки. Во время запуска и поиска значка нет.\n• Если доступно обновление, кнопка становится зелёной и показывает новую версию.",
+  "notesEn": "• Check for updates and author support are now on the home screen.\n• AirPlay and Google Cast have separate indicators. A green check means ready, a red cross means unavailable or verification failed. No icon appears during startup or discovery.\n• The update button turns green and shows the new version when an update is available."
 }
