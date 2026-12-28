@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 30,
-  "versionName": "1.7",
-  "size": 4787774,
-  "sha256": "16d945f7c18fe2d4988a3b174dd5de96e6bbfc9fe584b91daed05ebfc993988f",
-  "notesRu": "• «Проверить обновления» и «Поблагодарить автора» теперь на главном экране.\n• У AirPlay и Google Cast отдельные индикаторы. Зелёная галочка означает готовность, красный крестик — недоступность или ошибку проверки. Во время запуска и поиска значка нет.\n• Если доступно обновление, кнопка становится зелёной и показывает новую версию.",
-  "notesEn": "• Check for updates and author support are now on the home screen.\n• AirPlay and Google Cast have separate indicators. A green check means ready, a red cross means unavailable or verification failed. No icon appears during startup or discovery.\n• The update button turns green and shows the new version when an update is available."
+  "versionCode": 31,
+  "versionName": "1.8",
+  "size": 4795966,
+  "sha256": "cea55124501e43895839c6d6b21d28fcc1cbcc389e71d5d61959408df9fe1bed",
+  "notesRu": "• В «Сервисе» появилась экспериментальная диагностика Miracast. Она проверяет разрешения, роли устройств и порт RTSP. Приём экрана и звука зависит от прошивки и пока не подтверждён на Mi Box 3.\n• Последняя проверка Miracast включена в локальный HTML-отчёт. Откройте «Сервис → История трансляций → Экспорт → Локальная история HTML».\n• При открытии инструкции Google Home поиск запускается автоматически. Кнопка «Повторить поиск» появляется только после неудачной проверки.",
+  "notesEn": "• Tools now includes experimental Miracast diagnostics for permissions, device roles and the RTSP port. Screen and audio reception depends on the firmware and remains unverified on Mi Box 3.\n• The latest Miracast check is included in Tools → Session history → Export → Local HTML history.\n• Opening the Google Home guide starts discovery automatically. Retry appears only after an unsuccessful check."
 }
