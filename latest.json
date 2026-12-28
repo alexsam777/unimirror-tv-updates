@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 31,
-  "versionName": "1.8",
-  "size": 4795966,
-  "sha256": "cea55124501e43895839c6d6b21d28fcc1cbcc389e71d5d61959408df9fe1bed",
-  "notesRu": "• В «Сервисе» появилась экспериментальная диагностика Miracast. Она проверяет разрешения, роли устройств и порт RTSP. Приём экрана и звука зависит от прошивки и пока не подтверждён на Mi Box 3.\n• Последняя проверка Miracast включена в локальный HTML-отчёт. Откройте «Сервис → История трансляций → Экспорт → Локальная история HTML».\n• При открытии инструкции Google Home поиск запускается автоматически. Кнопка «Повторить поиск» появляется только после неудачной проверки.",
-  "notesEn": "• Tools now includes experimental Miracast diagnostics for permissions, device roles and the RTSP port. Screen and audio reception depends on the firmware and remains unverified on Mi Box 3.\n• The latest Miracast check is included in Tools → Session history → Export → Local HTML history.\n• Opening the Google Home guide starts discovery automatically. Retry appears only after an unsuccessful check."
+  "versionCode": 32,
+  "versionName": "1.9",
+  "size": 4800062,
+  "sha256": "a7059190b2ed19c162d4f45390a7a65a96bf618417b76859604759dbaa8b806a",
+  "notesRu": "• В «Сервис → Диагностика Miracast» добавлена проверка Miracast R2 через домашнюю сеть. Подключите оба устройства к одному роутеру и откройте «Трансляцию» на телефоне. Совместимость с Mi Box 3 и HyperOS пока не подтверждена.\n• Wi-Fi Direct показывает для подключения только готовые источники и учитывает обе роли устройств. Ожидание подключения к порту RTSP увеличено до 90 секунд.\n• Показатели диагностики разбиты на строки.",
+  "notesEn": "• Tools → Miracast diagnostics now offers an experimental Miracast R2 LAN check. Connect both devices to one router and open Cast on your phone. Compatibility with Mi Box 3 and HyperOS is unconfirmed.\n• Wi-Fi Direct lists only ready sources for connection and counts both roles of dual-role devices. RTSP port connection attempts can now take up to 90 seconds.\n• Diagnostic details are split across lines."
 }
