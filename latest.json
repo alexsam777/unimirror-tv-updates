@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 28,
-  "versionName": "1.5",
+  "versionCode": 29,
+  "versionName": "1.6",
   "size": 4783454,
-  "sha256": "bd93cc9a827fcc5ef0b1210eb3729a6e1776ae71f30c3473c6a4727460fb3d6b",
-  "notesRu": "• В меню Apple · AirPlay → «Видео и звук» появились два режима. По умолчанию включено «Плавное видео» с буфером до 150 мс. «Стандартный» сохраняет низкую задержку.\n• В режиме «Плавное видео» приёмник согласует время показа кадров с частотой экрана и временными метками AirPlay.\n• В истории сеанса видны частота экрана, оценка FPS потока, опоздания кадров, паузы и данные синхронизации часов.",
-  "notesEn": "• Apple · AirPlay → Video & audio offers two modes. Smooth video is on by default with up to 150 ms of buffering. Standard keeps latency low.\n• Smooth video schedules frames using AirPlay timestamps and display refresh timing.\n• Session history shows display refresh rate, estimated stream FPS, late frames, gaps and clock sync diagnostics."
+  "sha256": "6482e84ee15bf048024a409c3fcc55a9410dee43fadf053a9d0a8f405a31d4c3",
+  "notesRu": "• На главном экране остались два способа подключения — Apple · AirPlay и Android · Google Home.\n• В «Настройках» можно выбрать разрешение и автозапуск. В «Сервисе» доступны перезапуск, история, обновления, поддержка и сведения о версии.\n• В инструкции Google Home остались имя приставки, поиск и QR-код. Экспериментальные способы подключения скрыты.",
+  "notesEn": "• The home screen now offers Apple · AirPlay and Android · Google Home.\n• Settings contains resolution and auto-start. Tools contains restart, history, updates, support and version information.\n• The Google Home guide keeps device discovery, the receiver name and QR code. Experimental connection options are hidden."
 }
