@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 34,
-  "versionName": "1.11",
-  "size": 4808254,
-  "sha256": "a50753a5168d24dde1bafb0ff9015fb36be75a698c06045e0218c38ad5159515",
-  "notesRu": "• При следующих обновлениях после загрузки будет виден этап проверки файла и подписи.\n• Перед запуском установщика UniMirror дождётся закрытия окна загрузки.\n• Если установщик не открылся, нажмите «Установить». Приложение повторно проверит сохранённый APK и использует его без новой загрузки, если файл подходит.",
-  "notesEn": "• Future updates will show when the APK and signature are being verified.\n• UniMirror waits for the download dialog to close before opening the installer.\n• If the installer does not open, select Install. UniMirror rechecks the cached APK and reuses it if it matches the update."
+  "versionCode": 35,
+  "versionName": "1.12",
+  "size": 4812350,
+  "sha256": "c576e7b52a150971bb35f7ccdff8d810b6b7d93b18aa83cba86cf5c04de14398",
+  "notesRu": "• В «Сервис → Диагностика Miracast» добавлена экспериментальная кнопка «Объявить экран · WFD IE». Подключение начинает телефон через штатную «Трансляцию».\n• UniMirror использует уже активную роль экрана или запрашивает её у Android при наличии системного разрешения. Если прошивка запрещает объявление, диагностика покажет причину. Работа на Mi Box 3 пока не подтверждена.",
+  "notesEn": "• Tools → Miracast diagnostics now includes an experimental Advertise display · WFD IE option. Start the connection from Cast on the phone.\n• UniMirror uses an existing available sink or requests one when Android grants the system permission. Diagnostics explain when firmware blocks advertising. Mi Box 3 support remains unconfirmed."
 }
