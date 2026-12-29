@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 32,
-  "versionName": "1.9",
-  "size": 4800062,
-  "sha256": "a7059190b2ed19c162d4f45390a7a65a96bf618417b76859604759dbaa8b806a",
-  "notesRu": "• В «Сервис → Диагностика Miracast» добавлена проверка Miracast R2 через домашнюю сеть. Подключите оба устройства к одному роутеру и откройте «Трансляцию» на телефоне. Совместимость с Mi Box 3 и HyperOS пока не подтверждена.\n• Wi-Fi Direct показывает для подключения только готовые источники и учитывает обе роли устройств. Ожидание подключения к порту RTSP увеличено до 90 секунд.\n• Показатели диагностики разбиты на строки.",
-  "notesEn": "• Tools → Miracast diagnostics now offers an experimental Miracast R2 LAN check. Connect both devices to one router and open Cast on your phone. Compatibility with Mi Box 3 and HyperOS is unconfirmed.\n• Wi-Fi Direct lists only ready sources for connection and counts both roles of dual-role devices. RTSP port connection attempts can now take up to 90 seconds.\n• Diagnostic details are split across lines."
+  "versionCode": 33,
+  "versionName": "1.10",
+  "size": 4804158,
+  "sha256": "9a152c8b9f88f7cb238e0e3de9c825b03070641b0667a7a8c6ed389e13916a28",
+  "notesRu": "• В диагностике Miracast R2 можно сравнить два формата одного сохранённого идентификатора.\n• Добавлены счётчик запросов mDNS и адрес последнего отправителя на экране. В локальный отчёт адрес не попадает.\n• Раздельно показаны признаки поддержки WFD в прошивке, подключение, согласование RTSP, видео и звук. Совместимость с HyperOS остаётся экспериментальной.",
+  "notesEn": "• Miracast R2 diagnostics can compare two encodings of one saved identifier.\n• The mDNS query counter shows the latest sender on screen only. Its address stays out of the report.\n• Firmware indicators, connection, RTSP negotiation, video and audio are shown separately. HyperOS compatibility remains experimental."
 }
