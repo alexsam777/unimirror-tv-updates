@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 35,
-  "versionName": "1.12",
-  "size": 4812350,
-  "sha256": "c576e7b52a150971bb35f7ccdff8d810b6b7d93b18aa83cba86cf5c04de14398",
-  "notesRu": "• В «Сервис → Диагностика Miracast» добавлена экспериментальная кнопка «Объявить экран · WFD IE». Подключение начинает телефон через штатную «Трансляцию».\n• UniMirror использует уже активную роль экрана или запрашивает её у Android при наличии системного разрешения. Если прошивка запрещает объявление, диагностика покажет причину. Работа на Mi Box 3 пока не подтверждена.",
-  "notesEn": "• Tools → Miracast diagnostics now includes an experimental Advertise display · WFD IE option. Start the connection from Cast on the phone.\n• UniMirror uses an existing available sink or requests one when Android grants the system permission. Diagnostics explain when firmware blocks advertising. Mi Box 3 support remains unconfirmed."
+  "versionCode": 36,
+  "versionName": "1.13",
+  "size": 4816446,
+  "sha256": "ede1de9e15939679f508c592cfc493e19da786346c40838a495f51dcb162ffb6",
+  "notesRu": "• В «Сервис → Диагностика Miracast» добавлена кнопка «Проверить прошивку». Она показывает модель, сборку Android, системные компоненты и библиотеки Wi-Fi Display.\n• Проверка Wi-Fi Direct отмечает получение события IPADDR_INFORMATION.\n• Если доступен проверенный системный приёмник Amlogic, его можно открыть отдельно с подтверждением. Диагностика не выдаёт системных разрешений и не гарантирует поддержку Miracast.",
+  "notesEn": "• Tools → Miracast diagnostics → Inspect firmware shows the device model, Android build, system components and Wi-Fi Display libraries.\n• Wi-Fi Direct diagnostics report whether an IPADDR_INFORMATION event was observed.\n• A verified Amlogic receiver can be opened separately with confirmation when available. Diagnostics do not grant system permissions or guarantee Miracast support."
 }
