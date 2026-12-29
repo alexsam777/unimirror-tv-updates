@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 33,
-  "versionName": "1.10",
-  "size": 4804158,
-  "sha256": "9a152c8b9f88f7cb238e0e3de9c825b03070641b0667a7a8c6ed389e13916a28",
-  "notesRu": "• В диагностике Miracast R2 можно сравнить два формата одного сохранённого идентификатора.\n• Добавлены счётчик запросов mDNS и адрес последнего отправителя на экране. В локальный отчёт адрес не попадает.\n• Раздельно показаны признаки поддержки WFD в прошивке, подключение, согласование RTSP, видео и звук. Совместимость с HyperOS остаётся экспериментальной.",
-  "notesEn": "• Miracast R2 diagnostics can compare two encodings of one saved identifier.\n• The mDNS query counter shows the latest sender on screen only. Its address stays out of the report.\n• Firmware indicators, connection, RTSP negotiation, video and audio are shown separately. HyperOS compatibility remains experimental."
+  "versionCode": 34,
+  "versionName": "1.11",
+  "size": 4808254,
+  "sha256": "a50753a5168d24dde1bafb0ff9015fb36be75a698c06045e0218c38ad5159515",
+  "notesRu": "• При следующих обновлениях после загрузки будет виден этап проверки файла и подписи.\n• Перед запуском установщика UniMirror дождётся закрытия окна загрузки.\n• Если установщик не открылся, нажмите «Установить». Приложение повторно проверит сохранённый APK и использует его без новой загрузки, если файл подходит.",
+  "notesEn": "• Future updates will show when the APK and signature are being verified.\n• UniMirror waits for the download dialog to close before opening the installer.\n• If the installer does not open, select Install. UniMirror rechecks the cached APK and reuses it if it matches the update."
 }
