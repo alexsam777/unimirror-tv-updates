@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 36,
-  "versionName": "1.13",
-  "size": 4816446,
-  "sha256": "ede1de9e15939679f508c592cfc493e19da786346c40838a495f51dcb162ffb6",
-  "notesRu": "• В «Сервис → Диагностика Miracast» добавлена кнопка «Проверить прошивку». Она показывает модель, сборку Android, системные компоненты и библиотеки Wi-Fi Display.\n• Проверка Wi-Fi Direct отмечает получение события IPADDR_INFORMATION.\n• Если доступен проверенный системный приёмник Amlogic, его можно открыть отдельно с подтверждением. Диагностика не выдаёт системных разрешений и не гарантирует поддержку Miracast.",
-  "notesEn": "• Tools → Miracast diagnostics → Inspect firmware shows the device model, Android build, system components and Wi-Fi Display libraries.\n• Wi-Fi Direct diagnostics report whether an IPADDR_INFORMATION event was observed.\n• A verified Amlogic receiver can be opened separately with confirmation when available. Diagnostics do not grant system permissions or guarantee Miracast support."
+  "versionCode": 37,
+  "versionName": "1.14",
+  "size": 4820542,
+  "sha256": "d39839821f668c61aee62abb2a01bc04c59eb6d06a682e041b5340fdb1745e5c",
+  "notesRu": "• В разделе «Сервис → Диагностика Miracast → Проверить прошивку» появился поиск системного приложения, которое принимает команду запуска Miracast от Xiaomi MiLink.\n• Если доступно одно подходящее приложение, его можно открыть с пульта после подтверждения. Поддержка Miracast зависит от прошивки.",
+  "notesEn": "• Tools → Miracast diagnostics → Inspect firmware now checks for a system app that handles Xiaomi MiLink’s Miracast launch request.\n• If exactly one eligible app is available, you can open it with the remote after confirmation. Miracast support depends on the firmware."
 }
