@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 37,
-  "versionName": "1.14",
-  "size": 4820542,
-  "sha256": "d39839821f668c61aee62abb2a01bc04c59eb6d06a682e041b5340fdb1745e5c",
-  "notesRu": "• В разделе «Сервис → Диагностика Miracast → Проверить прошивку» появился поиск системного приложения, которое принимает команду запуска Miracast от Xiaomi MiLink.\n• Если доступно одно подходящее приложение, его можно открыть с пульта после подтверждения. Поддержка Miracast зависит от прошивки.",
-  "notesEn": "• Tools → Miracast diagnostics → Inspect firmware now checks for a system app that handles Xiaomi MiLink’s Miracast launch request.\n• If exactly one eligible app is available, you can open it with the remote after confirmation. Miracast support depends on the firmware."
+  "versionCode": 38,
+  "versionName": "1.15",
+  "size": 4824638,
+  "sha256": "8e835045187f3519d85075a0188d4e9215c52111376b9a49d3ea87ef1799dd67",
+  "notesRu": "• Во время повтора экрана AirPlay нажмите ОК. Панель показывает разрешение, FPS, битрейт, паузы и пропуски кадров. Через 5 секунд она скрывается. Удерживайте ОК для подробной диагностики.\n• Выберите «Звук» стрелками ← →. Стрелки ↑ ↓ сдвигают звук на 10 мс в пределах ±300 мс. ОК переключает автоматический и ручной режим. Настройка сохраняется.\n• В разделе «Экран» нажимайте ОК для смены масштаба. Кнопка «Назад» скрывает панель. Для отключения выберите «Завершить».",
+  "notesEn": "• Press OK while mirroring via AirPlay for resolution, FPS, bitrate, input gaps and dropped frames. The bar hides after 5 seconds. Hold OK for full diagnostics.\n• Select Audio with ← →. Use ↑ ↓ for live 10 ms adjustments up to ±300 ms. OK toggles automatic and manual sync. Your preference is saved.\n• Select Screen and press OK to change scale. Back hides the bar. Select Disconnect to end mirroring."
 }
