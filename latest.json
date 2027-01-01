@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 39,
-  "versionName": "1.16",
-  "size": 4824638,
-  "sha256": "589964d5c07d967ef9593ee6d651f0bcc14af47bef0f79727a08ec3a8d21e333",
-  "notesRu": "• AirPlay подстраивает дополнительную ёмкость аудиобуфера до 100 мс и уменьшает её постепенно после стабильного воспроизведения.\n• В режиме «Плавное видео» при стабильном потоке общий запас звука и видео может уменьшаться до 70 мс. Автосинхронизация учитывает устойчивый дрейф от 25 мс.\n• История показывает фактический режим и раздельное время ожидания в очереди, прохождения кодека и вывода кадра, если приставка сообщает время показа.",
-  "notesEn": "• AirPlay adjusts extra audio capacity up to 100 ms and reduces it gradually after stable playback.\n• Smooth video can lower the shared audio/video buffer to 70 ms on steady streams. Auto sync now responds to sustained drift from 25 ms.\n• History shows the actual playback mode and separates queue, codec and render times where render timestamps are available."
+  "versionCode": 40,
+  "versionName": "1.17",
+  "size": 4828902,
+  "sha256": "2178b50ac0b4968a51abee2f1434fe1c8a943956dc8668772ffd53c72fa4d3d1",
+  "notesRu": "• На главном экране появились крупные карточки для устройств Apple и Android. На каждой видны имя приёмника и его статус. Приложение запоминает последнюю выбранную карточку.\n• При поиске AirPlay приставка сразу сообщает, если у приёмника нет IPv6-адреса. Это может сократить ожидание запроса PIN на iPhone.\n• В подробностях сеанса появилась строка «TCP → отправка запроса PIN». Она показывает время от подключения до отправки запроса приставкой.",
+  "notesEn": "• Larger home screen cards show receiver names and status for Apple devices and Android. The app remembers the last selected card.\n• AirPlay discovery now replies immediately when the receiver has no IPv6 address. This may shorten the wait for the PIN prompt on iPhone.\n• Session details now show the time from the TCP connection to the receiver sending the PIN challenge."
 }
