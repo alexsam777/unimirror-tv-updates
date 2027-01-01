@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 43,
-  "versionName": "1.20",
-  "size": 4837094,
-  "sha256": "32e7e331d237f5d752e82b9ab220e7058c4899fe53a4192a5d9e0bdf365477b4",
-  "notesRu": "• Новый режим «Видео · Авто» выбирает буфер по ритму кадров. Сохранённый ручной выбор остаётся в силе.\n• В истории появился краткий итог и разбивка времени ожидания PIN. Для HTTP-запросов с Expect: 100-continue добавлен промежуточный ответ.\n• Если окно PIN не открылось поверх другого приложения, откройте уведомление AirPlay или вернитесь в UniMirror TV.\n• Будущие обновления сначала загружаются из GitHub Releases. Резервный канал сохранён.",
-  "notesEn": "• Auto playback adjusts buffering to frame cadence. Saved manual preferences are preserved.\n• Session reports include a summary and PIN timing breakdown. HTTP clients requesting 100 Continue now receive an interim response.\n• Open the AirPlay notification or return to UniMirror TV if the background PIN window did not appear.\n• Upcoming updates prefer GitHub Releases with fallback to the original channel."
+  "versionCode": 44,
+  "versionName": "1.21",
+  "size": 4849446,
+  "sha256": "9ed18c40581c473618d791babd470352f89538032c2a0e7986493b09cc057845",
+  "notesRu": "• В истории трансляций откройте сеанс и выберите «QR · на телефон» или нажмите «QR · вся история» для последних 20 сеансов.\n• Наведите камеру телефона на QR-код в той же домашней сети. Ссылку можно открыть до закрытия окна или в течение 5 минут. Загруженный отчёт остаётся в браузере.\n• Цветовая оценка, копирование и скачивание обезличенного отчёта в TXT и JSON.\n• На Mi Box 3 автосинхронизация AirPlay начинается с −20 мс. Стрелки регулируют звук от текущей поправки. Сохранённые ручные настройки не меняются.",
+  "notesEn": "• In session history open a session and select QR · open on phone, or choose QR · all sessions for up to 20 recent sessions.\n• Scan on the same home network. Access expires after 5 minutes or when you close the dialog. The loaded report stays in your browser.\n• Color ratings, copy and download anonymized reports in TXT and JSON.\n• AirPlay audio sync on Mi Box 3 now starts at −20 ms in Auto. Adjust from the current correction with the remote. Existing manual settings are preserved."
 }
