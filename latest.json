@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 48,
-  "versionName": "1.25",
+  "versionCode": 49,
+  "versionName": "1.26",
   "size": 4841254,
-  "sha256": "493ba322baa4ff595bba88185b6fbad39135c305d3cb892533d7decc1a375dd7",
-  "notesRu": "• В авторежиме AirPlay быстрее возвращается быстрый отклик при переходе к высокой частоте кадров.\n• При стабильном потоке сокращается запас буфера. При опустошениях аудиобуфера запас снова увеличивается.\n• Во время ожидания свободного входа AAC-декодера приложение забирает готовый звук.",
-  "notesEn": "• Auto playback reacts sooner to rapid frame sequences and reduces buffering during stable playback. Audio underruns restore the buffer margin.\n• Drain ready PCM while waiting for AAC decoder input."
+  "sha256": "0cbfafcc03f2c2c00b3e0217e76a71cd378ac086f06ff69a4c40d00fd6b49a1c",
+  "notesRu": "• В настройках качества AirPlay появился режим «Авто». Он подбирает 1080p или 720p и 30 или 24 кадра/с по возможностям устройства и длительным сеансам. Ручной выбор сохраняется.\n• При устойчивом зависании декодера приложение может начать восстановление уже через 0,75 с на ключевом кадре. После ошибки запуска повторная попытка выполняется без переподключения телефона.",
+  "notesEn": "• New Auto quality mode chooses 1080p or 720p and 30 or 24 fps based on hardware and longer playback sessions. Manual resolution choices are preserved.\n• Recover stalled video sooner on an independent frame and retry failed decoder startup without reconnecting the phone."
 }
