@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 41,
-  "versionName": "1.18",
-  "size": 4828902,
-  "sha256": "18218b29ade1af34b570258122996aec87109313fdbe8584a0494e5f59ff56f9",
-  "notesRu": "• На главном экране сохранено плавное увеличение при выборе. Карточки и кнопки стали немного уже, чтобы рамки целиком помещались по краям.\n• На Xiaomi Mi Box 3 при повторе экрана AirPlay в режиме «Авто» изображение изначально задерживается на 30 мс для компенсации отставания звука. Ручная настройка работает как раньше.\n• Автосинхронизация учитывает устойчивый дрейф от 18 мс, сохраняет поправку при кратких паузах и использует время показа кадров, когда приставка его сообщает.",
-  "notesEn": "• Home cards and buttons keep their focus animation with more space for the outlines on both sides.\n• Automatic AirPlay screen mirroring sync on Xiaomi Mi Box 3 starts with a 30 ms video delay to compensate for audio lag. Manual settings are unchanged.\n• Auto sync adjusts for sustained drift from 18 ms, retains corrections across brief stalls and uses frame render timestamps when available."
+  "versionCode": 42,
+  "versionName": "1.19",
+  "size": 4832998,
+  "sha256": "5b9ffda0aa48dfb185a450bb3d3d79af7a7c1f53afee0159c2eda3743a1d25c4",
+  "notesRu": "• На главном экране теперь «Apple · AirPlay» для iPhone, iPad и Mac. Подписи статусов — «AirPlay готов» и «Google Cast готов».\n• При повторе экрана нажмите ОК, выберите третью кнопку и переключайтесь между «Быстрым откликом» для прокрутки и «Плавным видео». Выбор сохраняется. На Mi Box 3 при отсутствии сохранённой настройки включён быстрый режим.\n• В быстром режиме кадры выводятся без дополнительного ожидания после декодирования. При перегрузке приложение раньше переходит к свежему ключевому кадру. На панели видна задержка очереди и декодера.\n• AirPlay заранее сообщает о требовании пароля при обнаружении. В истории сеанса появились интервалы между отрисовкой PIN, отправкой запроса и ответом телефона. Время ответа включает ввод кода.",
+  "notesEn": "• The Apple · AirPlay card covers iPhone, iPad and Mac. Both home cards now use matching ready labels.\n• Press OK while mirroring and use the third button to switch between Fast response for scrolling and Smooth video. The selection is saved. Mi Box 3 defaults to Fast response unless a preference is already saved.\n• Fast response removes extra scheduling after decoding and catches up earlier at keyframes. The panel shows queue and decoder latency.\n• AirPlay announces password requirements consistently during discovery. Session history includes PIN draw, challenge and response intervals. Response time includes typing the code."
 }
