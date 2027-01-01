@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 42,
-  "versionName": "1.19",
-  "size": 4832998,
-  "sha256": "5b9ffda0aa48dfb185a450bb3d3d79af7a7c1f53afee0159c2eda3743a1d25c4",
-  "notesRu": "• На главном экране теперь «Apple · AirPlay» для iPhone, iPad и Mac. Подписи статусов — «AirPlay готов» и «Google Cast готов».\n• При повторе экрана нажмите ОК, выберите третью кнопку и переключайтесь между «Быстрым откликом» для прокрутки и «Плавным видео». Выбор сохраняется. На Mi Box 3 при отсутствии сохранённой настройки включён быстрый режим.\n• В быстром режиме кадры выводятся без дополнительного ожидания после декодирования. При перегрузке приложение раньше переходит к свежему ключевому кадру. На панели видна задержка очереди и декодера.\n• AirPlay заранее сообщает о требовании пароля при обнаружении. В истории сеанса появились интервалы между отрисовкой PIN, отправкой запроса и ответом телефона. Время ответа включает ввод кода.",
-  "notesEn": "• The Apple · AirPlay card covers iPhone, iPad and Mac. Both home cards now use matching ready labels.\n• Press OK while mirroring and use the third button to switch between Fast response for scrolling and Smooth video. The selection is saved. Mi Box 3 defaults to Fast response unless a preference is already saved.\n• Fast response removes extra scheduling after decoding and catches up earlier at keyframes. The panel shows queue and decoder latency.\n• AirPlay announces password requirements consistently during discovery. Session history includes PIN draw, challenge and response intervals. Response time includes typing the code."
+  "versionCode": 43,
+  "versionName": "1.20",
+  "size": 4837094,
+  "sha256": "32e7e331d237f5d752e82b9ab220e7058c4899fe53a4192a5d9e0bdf365477b4",
+  "notesRu": "• Новый режим «Видео · Авто» выбирает буфер по ритму кадров. Сохранённый ручной выбор остаётся в силе.\n• В истории появился краткий итог и разбивка времени ожидания PIN. Для HTTP-запросов с Expect: 100-continue добавлен промежуточный ответ.\n• Если окно PIN не открылось поверх другого приложения, откройте уведомление AirPlay или вернитесь в UniMirror TV.\n• Будущие обновления сначала загружаются из GitHub Releases. Резервный канал сохранён.",
+  "notesEn": "• Auto playback adjusts buffering to frame cadence. Saved manual preferences are preserved.\n• Session reports include a summary and PIN timing breakdown. HTTP clients requesting 100 Continue now receive an interim response.\n• Open the AirPlay notification or return to UniMirror TV if the background PIN window did not appear.\n• Upcoming updates prefer GitHub Releases with fallback to the original channel."
 }
