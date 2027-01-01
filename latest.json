@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 47,
-  "versionName": "1.24",
+  "versionCode": 48,
+  "versionName": "1.25",
   "size": 4841254,
-  "sha256": "64cf954023f3acab60eebd15b0e3f1b2e640614f5a2d1704c172c990b7bcaecc",
-  "notesRu": "• При загрузке обновлений видны проценты, скачанный объём и размер файла в МБ. Изменение будет видно со следующей загрузки после установки этой версии.\n• В разделе Android появилась помощь при обрыве трансляции Google Home и переход к настройкам Google Cast на совместимых приставках.\n• Изменена обработка готовых видео- и аудиокадров AirPlay. Отчёт сохраняет пик буфера при смене режима и показывает паузы при подаче кадров в декодер.",
-  "notesEn": "• Update downloads show progress and downloaded and total MB, starting with the next download after installing this version.\n• Android instructions include casting troubleshooting and a Google Cast settings shortcut where available.\n• Adjusted AirPlay video and audio output handling. Reports preserve peak buffering across mode changes and count gaps during decoder input."
+  "sha256": "493ba322baa4ff595bba88185b6fbad39135c305d3cb892533d7decc1a375dd7",
+  "notesRu": "• В авторежиме AirPlay быстрее возвращается быстрый отклик при переходе к высокой частоте кадров.\n• При стабильном потоке сокращается запас буфера. При опустошениях аудиобуфера запас снова увеличивается.\n• Во время ожидания свободного входа AAC-декодера приложение забирает готовый звук.",
+  "notesEn": "• Auto playback reacts sooner to rapid frame sequences and reduces buffering during stable playback. Audio underruns restore the buffer margin.\n• Drain ready PCM while waiting for AAC decoder input."
 }
