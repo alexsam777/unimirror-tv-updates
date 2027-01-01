@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 46,
-  "versionName": "1.23",
-  "size": 4837158,
-  "sha256": "9065db9a97dee97b6297653b196499af1ae3d7a1c4ceb4285694100f31e2ea89",
-  "notesRu": "• Для QR-отчёта проверяются доступные сети Wi-Fi и Ethernet, включая сетевые интерфейсы приставки.\n• Если полную страницу открыть не удалось, приложение показывает этап ошибки и пробует вывести краткую сводку одного сеанса прямо в QR-коде.",
-  "notesEn": "• QR reports now try available Wi-Fi and Ethernet addresses, including physical TV interfaces.\n• If the page cannot be served, the dialog identifies the failed step and tries to show a compact single-session summary as an offline QR code."
+  "versionCode": 47,
+  "versionName": "1.24",
+  "size": 4841254,
+  "sha256": "64cf954023f3acab60eebd15b0e3f1b2e640614f5a2d1704c172c990b7bcaecc",
+  "notesRu": "• При загрузке обновлений видны проценты, скачанный объём и размер файла в МБ. Изменение будет видно со следующей загрузки после установки этой версии.\n• В разделе Android появилась помощь при обрыве трансляции Google Home и переход к настройкам Google Cast на совместимых приставках.\n• Изменена обработка готовых видео- и аудиокадров AirPlay. Отчёт сохраняет пик буфера при смене режима и показывает паузы при подаче кадров в декодер.",
+  "notesEn": "• Update downloads show progress and downloaded and total MB, starting with the next download after installing this version.\n• Android instructions include casting troubleshooting and a Google Cast settings shortcut where available.\n• Adjusted AirPlay video and audio output handling. Reports preserve peak buffering across mode changes and count gaps during decoder input."
 }
