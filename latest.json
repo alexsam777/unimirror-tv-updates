@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 44,
-  "versionName": "1.21",
-  "size": 4849446,
-  "sha256": "9ed18c40581c473618d791babd470352f89538032c2a0e7986493b09cc057845",
-  "notesRu": "• В истории трансляций откройте сеанс и выберите «QR · на телефон» или нажмите «QR · вся история» для последних 20 сеансов.\n• Наведите камеру телефона на QR-код в той же домашней сети. Ссылку можно открыть до закрытия окна или в течение 5 минут. Загруженный отчёт остаётся в браузере.\n• Цветовая оценка, копирование и скачивание обезличенного отчёта в TXT и JSON.\n• На Mi Box 3 автосинхронизация AirPlay начинается с −20 мс. Стрелки регулируют звук от текущей поправки. Сохранённые ручные настройки не меняются.",
-  "notesEn": "• In session history open a session and select QR · open on phone, or choose QR · all sessions for up to 20 recent sessions.\n• Scan on the same home network. Access expires after 5 minutes or when you close the dialog. The loaded report stays in your browser.\n• Color ratings, copy and download anonymized reports in TXT and JSON.\n• AirPlay audio sync on Mi Box 3 now starts at −20 ms in Auto. Adjust from the current correction with the remote. Existing manual settings are preserved."
+  "versionCode": 45,
+  "versionName": "1.22",
+  "size": 4837158,
+  "sha256": "4dfdf982afdbbb05c9a30f4471e5b4b586c155a0a01b10769ef8fba0a2bfea8d",
+  "notesRu": "• В авторежиме AirPlay единичная задержка кадра больше не сбрасывает плавное воспроизведение. При переходе к видео запас буфера растёт постепенно.\n• Во время ожидания следующего аудиопакета приложение выводит уже готовый звук. Ручная поправка синхронизации сохраняется.\n• Сокращена фоновая работа в ожидании подключения. Удалены устаревшие компоненты и лишнее разрешение показа поверх окон.",
+  "notesEn": "• AirPlay Auto tolerates brief frame delays and gradually builds up the playback buffer when switching to smooth video.\n• Ready audio is drained while waiting for the next scheduled packet. Manual sync settings are preserved.\n• Reduced idle activity and removed obsolete components and the unused overlay permission."
 }
