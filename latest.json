@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 40,
-  "versionName": "1.17",
+  "versionCode": 41,
+  "versionName": "1.18",
   "size": 4828902,
-  "sha256": "2178b50ac0b4968a51abee2f1434fe1c8a943956dc8668772ffd53c72fa4d3d1",
-  "notesRu": "• На главном экране появились крупные карточки для устройств Apple и Android. На каждой видны имя приёмника и его статус. Приложение запоминает последнюю выбранную карточку.\n• При поиске AirPlay приставка сразу сообщает, если у приёмника нет IPv6-адреса. Это может сократить ожидание запроса PIN на iPhone.\n• В подробностях сеанса появилась строка «TCP → отправка запроса PIN». Она показывает время от подключения до отправки запроса приставкой.",
-  "notesEn": "• Larger home screen cards show receiver names and status for Apple devices and Android. The app remembers the last selected card.\n• AirPlay discovery now replies immediately when the receiver has no IPv6 address. This may shorten the wait for the PIN prompt on iPhone.\n• Session details now show the time from the TCP connection to the receiver sending the PIN challenge."
+  "sha256": "18218b29ade1af34b570258122996aec87109313fdbe8584a0494e5f59ff56f9",
+  "notesRu": "• На главном экране сохранено плавное увеличение при выборе. Карточки и кнопки стали немного уже, чтобы рамки целиком помещались по краям.\n• На Xiaomi Mi Box 3 при повторе экрана AirPlay в режиме «Авто» изображение изначально задерживается на 30 мс для компенсации отставания звука. Ручная настройка работает как раньше.\n• Автосинхронизация учитывает устойчивый дрейф от 18 мс, сохраняет поправку при кратких паузах и использует время показа кадров, когда приставка его сообщает.",
+  "notesEn": "• Home cards and buttons keep their focus animation with more space for the outlines on both sides.\n• Automatic AirPlay screen mirroring sync on Xiaomi Mi Box 3 starts with a 30 ms video delay to compensate for audio lag. Manual settings are unchanged.\n• Auto sync adjusts for sustained drift from 18 ms, retains corrections across brief stalls and uses frame render timestamps when available."
 }
