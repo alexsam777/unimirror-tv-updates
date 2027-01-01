@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 45,
-  "versionName": "1.22",
+  "versionCode": 46,
+  "versionName": "1.23",
   "size": 4837158,
-  "sha256": "4dfdf982afdbbb05c9a30f4471e5b4b586c155a0a01b10769ef8fba0a2bfea8d",
-  "notesRu": "• В авторежиме AirPlay единичная задержка кадра больше не сбрасывает плавное воспроизведение. При переходе к видео запас буфера растёт постепенно.\n• Во время ожидания следующего аудиопакета приложение выводит уже готовый звук. Ручная поправка синхронизации сохраняется.\n• Сокращена фоновая работа в ожидании подключения. Удалены устаревшие компоненты и лишнее разрешение показа поверх окон.",
-  "notesEn": "• AirPlay Auto tolerates brief frame delays and gradually builds up the playback buffer when switching to smooth video.\n• Ready audio is drained while waiting for the next scheduled packet. Manual sync settings are preserved.\n• Reduced idle activity and removed obsolete components and the unused overlay permission."
+  "sha256": "9065db9a97dee97b6297653b196499af1ae3d7a1c4ceb4285694100f31e2ea89",
+  "notesRu": "• Для QR-отчёта проверяются доступные сети Wi-Fi и Ethernet, включая сетевые интерфейсы приставки.\n• Если полную страницу открыть не удалось, приложение показывает этап ошибки и пробует вывести краткую сводку одного сеанса прямо в QR-коде.",
+  "notesEn": "• QR reports now try available Wi-Fi and Ethernet addresses, including physical TV interfaces.\n• If the page cannot be served, the dialog identifies the failed step and tries to show a compact single-session summary as an offline QR code."
 }
