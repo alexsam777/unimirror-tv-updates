@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 49,
-  "versionName": "1.26",
-  "size": 4841254,
-  "sha256": "0cbfafcc03f2c2c00b3e0217e76a71cd378ac086f06ff69a4c40d00fd6b49a1c",
-  "notesRu": "• В настройках качества AirPlay появился режим «Авто». Он подбирает 1080p или 720p и 30 или 24 кадра/с по возможностям устройства и длительным сеансам. Ручной выбор сохраняется.\n• При устойчивом зависании декодера приложение может начать восстановление уже через 0,75 с на ключевом кадре. После ошибки запуска повторная попытка выполняется без переподключения телефона.",
-  "notesEn": "• New Auto quality mode chooses 1080p or 720p and 30 or 24 fps based on hardware and longer playback sessions. Manual resolution choices are preserved.\n• Recover stalled video sooner on an independent frame and retry failed decoder startup without reconnecting the phone."
+  "versionCode": 50,
+  "versionName": "1.27",
+  "size": 4845350,
+  "sha256": "34bf5f7527d8c6783daf3e9bb8f43448e74d478c8e371e373c039becae5090ae",
+  "notesRu": "• На Xiaomi Mi Box 3 при первом запуске синхронизация AirPlay установлена вручную на 0 мс. Сохранённые настройки не меняются. Автоматический режим остаётся доступен.\n• Если приставка редко подтверждает показ кадров, в истории и QR-отчёте дрейф отмечается как приблизительная оценка без предупреждения о рассинхронизации.\n• После завершения сеанса освобождаются временные аудиобуферы. Через 5 секунд после отключения в отчёт добавляется замер памяти PSS, если приставка остаётся в режиме ожидания.",
+  "notesEn": "• Xiaomi Mi Box 3 defaults to manual AirPlay sync at 0 ms. Existing choices are preserved and automatic sync is still available.\n• History and QR reports label drift estimates as approximate when display callbacks are sparse and suppress unconfirmed sync alerts.\n• Release temporary audio storage at session end. Reports include a second PSS reading five seconds after disconnect if the receiver remains idle."
 }
