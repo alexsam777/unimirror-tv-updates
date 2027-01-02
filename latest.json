@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.unimirror.tv",
-  "versionCode": 50,
-  "versionName": "1.27",
-  "size": 4845350,
-  "sha256": "34bf5f7527d8c6783daf3e9bb8f43448e74d478c8e371e373c039becae5090ae",
-  "notesRu": "• На Xiaomi Mi Box 3 при первом запуске синхронизация AirPlay установлена вручную на 0 мс. Сохранённые настройки не меняются. Автоматический режим остаётся доступен.\n• Если приставка редко подтверждает показ кадров, в истории и QR-отчёте дрейф отмечается как приблизительная оценка без предупреждения о рассинхронизации.\n• После завершения сеанса освобождаются временные аудиобуферы. Через 5 секунд после отключения в отчёт добавляется замер памяти PSS, если приставка остаётся в режиме ожидания.",
-  "notesEn": "• Xiaomi Mi Box 3 defaults to manual AirPlay sync at 0 ms. Existing choices are preserved and automatic sync is still available.\n• History and QR reports label drift estimates as approximate when display callbacks are sparse and suppress unconfirmed sync alerts.\n• Release temporary audio storage at session end. Reports include a second PSS reading five seconds after disconnect if the receiver remains idle."
+  "versionCode": 51,
+  "versionName": "1.28",
+  "size": 4853598,
+  "sha256": "3fd28eda8247dde8b91795d7b80936ad6da04c5decfb0adf85ee12d36f629147",
+  "notesRu": "• Обновлены настройки, сервис, история и окна обновлений.\n• Выберите сеанс для краткой сводки, подробностей или QR-кода. Сравните два видео или два аудиосеанса, в том числе из разных сборок.\n• В «Сервисе» доступны время работы, состояние AirPlay, память в ожидании и локальные счётчики воспроизведений и сбоев Java.\n• При запуске появляется уведомление о новой версии. Загрузка только по вашему выбору.",
+  "notesEn": "• Refreshed settings, service, history and update dialogs.\n• Open a session for a summary, details or QR code. Compare two video or two audio sessions across builds.\n• App status shows uptime, AirPlay availability, idle memory, playback and Java crash counters.\n• Startup checks notify you of new versions. Downloads remain manual."
 }
